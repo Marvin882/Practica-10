@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MatchGame_6439059.MainPage"
+             Shell.NavBarIsVisible="False"
+             Title="Match Game Indel">
+
+    <ScrollView>
+        <!-- Contenedor vertical principal con espacio entre elementos -->
+        <VerticalStackLayout Spacing="20" Padding="30,20" VerticalOptions="Center">
+
+            <!-- Título principal -->
+            <Label Text="Match Game Indel" x:Name="lblPrincipal" FontSize="Large" HorizontalOptions="Center" FontAttributes="Bold"/>
+
+            <!-- Muestra el tiempo transcurrido -->
+            <Label Text="Tiempo: 0.0s" x:Name="lblTiempo" FontSize="Medium" HorizontalOptions="Center"/>
+
+            <!-- Muestra el estado del juego o mensajes al jugador -->
+            <Label Text="¡Encuentra todas las parejas!" x:Name="lblMensaje" FontSize="Small" HorizontalOptions="Center"/>
+
+            <!-- Cuadrícula 4x4 donde se ubican los 16 botones -->
+            <Grid x:Name="Grid1">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition/>
+                    <ColumnDefinition/>
+                    <ColumnDefinition/>
+                    <ColumnDefinition/>
+                </Grid.ColumnDefinitions>
+                <Grid.RowDefinitions>
+                    <RowDefinition/>
+                    <RowDefinition/>
+                    <RowDefinition/>
+                    <RowDefinition/>
+                </Grid.RowDefinitions>
+
+                <!-- Fila 0 -->
+                <Button Text="?" FontSize="36" Clicked="Button_Clicked"/>
+                <Button Text="?" FontSize="36" Grid.Column="1" Clicked="Button_Clicked"/>
+                <Button Text="?" FontSize="36" Grid.Column="2" Clicked="Button_Clicked"/>
+                <Button Text="?" FontSize="36" Grid.Column="3" Clicked="Button_Clicked"/>
+
+                <!-- Fila 1 -->
+                <Button Text="?" FontSize="36" Grid.Row="1" Clicked="Button_Clicked"/>
+                <Button Text="?" FontSize="36" Grid.Row="1" Grid.Column="1" Clicked="Button_Clicked"/>
+                <Button Text="?" FontSize="36" Grid.Row="1" Grid.Column="2" Clicked="Button_Clicked"/>
+                <Button Text="?" FontSize="36" Grid.Row="1" Grid.Column="3" Clicked="Button_Clicked"/>
+
+                <!-- Fila 2 -->
+                <Button Text="?" FontSize="36" Grid.Row="2" Clicked="Button_Clicked"/>
+                <Button Text="?" FontSize="36" Grid.Row="2" Grid.Column="1" Clicked="Button_Clicked"/>
+                <Button Text="?" FontSize="36" Grid.Row="2" Grid.Column="2" Clicked="Button_Clicked"/>
+                <Button Text="?" FontSize="36" Grid.Row="2" Grid.Column="3" Clicked="Button_Clicked"/>
+
+                <!-- Fila 3 -->
+                <Button Text="?" FontSize="36" Grid.Row="3" Clicked="Button_Clicked"/>
+                <Button Text="?" FontSize="36" Grid.Row="3" Grid.Column="1" Clicked="Button_Clicked"/>
+                <Button Text="?" FontSize="36" Grid.Row="3" Grid.Column="2" Clicked="Button_Clicked"/>
+                <Button Text="?" FontSize="36" Grid.Row="3" Grid.Column="3" Clicked="Button_Clicked"/>
+            </Grid>
+
+            <!-- Botón opcional para reiniciar la partida manualmente -->
+            <Button Text="Reiniciar Juego" Clicked="Reiniciar_Clicked" HorizontalOptions="Center" Margin="0,10,0,0"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
